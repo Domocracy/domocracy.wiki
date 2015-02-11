@@ -6,7 +6,7 @@ The following diagram shows how to compose URLs
      |--->Admin/
      |      |--->User_Name
      |--->Dev/
-     |      |--->User_Name
+     |      |--->User_Name/
      |            |--->Room_Name/
      |                     |--->Dev_Name/
      |--->Public/
