@@ -1,3 +1,4 @@
+Structure of Urls
 
     IP/
     |--->User/
@@ -5,4 +6,7 @@
     |      |--->Admin/
     |      |--->Dev/
     |            |--->Room_Name/
-    |                     |--->Dev_Name
+    |                     |--->Dev_Name/
+    |--->Public/
+    |      |--->InfoHub/
+    |      |--->RegisterUser/
