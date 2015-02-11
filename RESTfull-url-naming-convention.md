@@ -15,4 +15,4 @@ The following diagram shows how to compose URLs
 
 
 
-Example:  `localhost/Timmy/Dev/LivingRoom/TV/`
+Example:  `localhost/public/InfoHub/` or `localhost/Dev/Timmy/LivingRoom/TV`
