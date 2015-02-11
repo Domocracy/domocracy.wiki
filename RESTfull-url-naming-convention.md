@@ -8,10 +8,10 @@ The following diagram shows how to compose URLs
      |--->Dev/
      |      |--->User_Name/
      |            |--->Room_Name/
-     |                     |--->Dev_Name/
+     |                     |--->Dev_Name
      |--->Public/
-     |      |--->InfoHub/
-     |      |--->RegisterUser/
+     |      |--->InfoHub
+     |      |--->RegisterUser
 
 
 
