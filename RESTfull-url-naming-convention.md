@@ -1,10 +1,12 @@
 The following diagram shows how to compose URLs
 
     IP/
-     |--->User_Name/
-     |      |--->Config/
-     |      |--->Admin/
-     |      |--->Dev/
+     |--->Config/
+     |      |--->User_Name
+     |--->Admin/
+     |      |--->User_Name
+     |--->Dev/
+     |      |--->User_Name
      |            |--->Room_Name/
      |                     |--->Dev_Name/
      |--->Public/
