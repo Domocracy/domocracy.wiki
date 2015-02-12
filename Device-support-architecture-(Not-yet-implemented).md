@@ -1,0 +1,2 @@
+Support for different devices and technologies is implemented through an architecture of dynamic libraries. All libraries are listed in a Json file that associates them to device types. Libraries implement factories that create the appropiate devices. For this to happen, base device classes need to be in a separate library.
+In run time, the server reads the Json, but delays library loading until someone actually tries to create a device of some type.
