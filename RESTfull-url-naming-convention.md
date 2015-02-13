@@ -5,11 +5,11 @@ The following diagram shows how to compose URLs
      |      |--->User_Name
      |--->Admin/
      |      |--->User_Name
-     |--->USER/
+     |--->user/
      |      |--->User_Id/
-     |            |--->Room_Name/
+     |            |--->room/
      |                     |--->Room_Id
-     |            |--->Device_Name/
+     |            |--->device/
      |                     |--->Device_Id
      |--->Public/
      |      |--->InfoHub
@@ -17,4 +17,4 @@ The following diagram shows how to compose URLs
 
 
 
-Example:  `localhost/public/InfoHub/` or `localhost/Dev/Timmy/LivingRoom/TV`
+Example:  `localhost/public/InfoHub/` or `localhost/user/Timmy/room/LivingRoom`
