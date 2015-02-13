@@ -5,10 +5,12 @@ The following diagram shows how to compose URLs
      |      |--->User_Name
      |--->Admin/
      |      |--->User_Name
-     |--->Dev/
-     |      |--->User_Name/
+     |--->USER/
+     |      |--->User_Id/
      |            |--->Room_Name/
-     |                     |--->Dev_Name
+     |                     |--->Room_Id
+     |            |--->Device_Name/
+     |                     |--->Device_Id
      |--->Public/
      |      |--->InfoHub
      |      |--->RegisterUser
