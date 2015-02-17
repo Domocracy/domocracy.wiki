@@ -4,6 +4,7 @@ This is the official resource for Documentation on Domocracy. Although at this t
 
 * [Build on your Raspberry Pi](https://github.com/joscormir/domocracy/wiki/How-to-build-the-latest-code-on-your-Raspi)
 * [RESTfull naming convention](https://github.com/joscormir/domocracy/wiki/RESTfull-url-naming-convention)
+*[HTTP Compliance](https://github.com/joscormir/domocracy/wiki/Http-compliance.)
 
 Architecture
 * https://github.com/joscormir/domocracy/wiki/Device-support-architecture-(Not-yet-implemented)
