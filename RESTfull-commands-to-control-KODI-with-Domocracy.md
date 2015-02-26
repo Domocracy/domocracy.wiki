@@ -2,11 +2,11 @@
 Request:
     * Method: GET
     * body: 
-	`{"cmd":"tvshows"}`
+	{"cmd":"tvshows"}
 
 The server response if fails with body:
 
-	`{"result":"fail"}`
+	{"result":"fail"}
 
 The server response if done with body:
 
