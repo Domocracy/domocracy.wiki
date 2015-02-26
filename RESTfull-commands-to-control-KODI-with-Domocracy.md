@@ -16,8 +16,8 @@ The server response with:
 
 
 
-       {"result":"ok", 
-       "tvshows":[
-                     {"tvshowid":JSON, "label":STRING},...{}
-                 ]
-       }
+	{"result":"ok", 
+	"tvshows":[
+		{"tvshowid":JSON, "label":STRING},...{}
+		]
+	}
