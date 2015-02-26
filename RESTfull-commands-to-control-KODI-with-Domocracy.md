@@ -14,8 +14,10 @@ The server response with:
 * Response:
     * body:
 
-       `{"result":"ok", `
-       `"tvshows":[`
-       `              {"tvshowid":JSON, "label":STRING},...{}`
-       `          ]`
-       `}`
+
+
+       {"result":"ok", 
+       "tvshows":[
+                     {"tvshowid":JSON, "label":STRING},...{}
+                 ]
+       }
