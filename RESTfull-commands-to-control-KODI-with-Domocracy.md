@@ -14,6 +14,7 @@ The server response with:
 * Response:
     * body:
 
+asdasd
 
 
 	{"result":"ok", 
