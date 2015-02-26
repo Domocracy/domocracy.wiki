@@ -2,6 +2,7 @@
 Request:
     * Method: GET
     * body: 
+
 	{"cmd":"tvshows"}
 
 The server response if fails with body:
