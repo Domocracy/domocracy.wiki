@@ -14,3 +14,8 @@ The server response if done with body:
 		{"tvshowid":JSON, "label":STRING},...{}
 		]
 	}
+
+### Sending play of last episode request
+Request with method = PUT:
+
+	{"cmd":"lastepisode", "tvshowid":JSON}
