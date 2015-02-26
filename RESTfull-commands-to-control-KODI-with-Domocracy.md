@@ -1,8 +1,5 @@
 ### Getting TV shows list
-Request:
-
-    * Method: GET
-    * body: 
+Request with method = GET:
 
 	{"cmd":"tvshows"}
 
