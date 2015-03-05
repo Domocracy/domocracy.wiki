@@ -6,6 +6,7 @@ This is the official resource for Documentation on Domocracy. Although at this t
 * [RESTfull naming convention](https://github.com/joscormir/domocracy/wiki/RESTfull-url-naming-convention)
 * [RESTfull Domocracy-KODI](https://github.com/joscormir/domocracy/wiki/RESTfull-commands-to-control-KODI-with-Domocracy)
 * [HTTP Compliance](https://github.com/joscormir/domocracy/wiki/Http-compliance.)
+* [User creation](https://github.com/joscormir/domocracy/wiki/User-creation)
 
 Architecture
 * https://github.com/joscormir/domocracy/wiki/Device-support-architecture-(Not-yet-implemented)
