@@ -4,7 +4,7 @@ Restricted users have limited permisions regarding the Hub. They can not create 
 
 Normal users, instead, have full permision for management of other users and creation and management of other users and devices.
 
-The creation process for a new user starts with a post request to the Hub at the address /public/newUser.
+The creation process for a new user starts with a post request to the Hub at the address **/public/newUser**.
 A Json object containing the type of user (restricted or normal) and all pertaining info must be sent as the request's body. The Hub will respond with a Json providing user credentials.
 
 In order for restricted users to directly gain remote access without prior local access, the whole generation process should be performed by the cloud service, which would notify both the Hub, the admin user, and the guest user.
