@@ -25,3 +25,6 @@
       
       # Install the mDNS implementation - avahi
       sudo apt-get install avahi-daemon
+
+
+Note: If instalation fails, change repositories and update aptitude.
