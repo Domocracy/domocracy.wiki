@@ -7,6 +7,7 @@ This is the official resource for Documentation on Domocracy. Although at this t
 * [RESTfull Domocracy-KODI](https://github.com/joscormir/domocracy/wiki/RESTfull-commands-to-control-KODI-with-Domocracy)
 * [HTTP Compliance](https://github.com/joscormir/domocracy/wiki/Http-compliance.)
 * [User creation](https://github.com/joscormir/domocracy/wiki/User-creation)
+* [Configure AVAHI on Raspbian](https://github.com/joscormir/domocracy/wiki/Configure-AVAHI-on-Raspbian)
 
 Architecture
 * https://github.com/joscormir/domocracy/wiki/Device-support-architecture-(Not-yet-implemented)
