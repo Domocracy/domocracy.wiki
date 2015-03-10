@@ -1,0 +1,27 @@
+([source](http://www.dodgycoder.net/2015/02/setting-up-bonjourzeroconfmdnsnsd.html))
+
+# Get superuser privileges
+sudo su
+
+# Change the host name of your Raspberry Pi from "raspberrypi" to "garagedoor"
+# Reference: http://www.howtogeek.com/167195/how-to-change-your-raspberry-pi-or-other-linux-devices-hostname/
+
+sudo nano /etc/hosts            # <== Replace raspberrypi with garagedoor
+sudo nano /etc/hostname         # <== Replace raspberrypi with garagedoor
+
+sudo /etc/init.d/hostname.sh    # Commit the changes. 
+sudo reboot                     # Reboot
+
+# Install the mDNS implementation - avahi
+# Reference: http://www.howtogeek.com/167190/how-and-why-to-assign-the-.local-domain-to-your-raspberry-pi/
+# Get superuser privileges
+sudo su
+
+# Update the package sources
+apt-get update
+
+# Ugrade the packages
+apt-get upgrade
+
+# Install the mDNS implementation - avahi
+sudo apt-get install avahi-daemon
