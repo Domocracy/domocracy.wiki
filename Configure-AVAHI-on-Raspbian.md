@@ -30,7 +30,17 @@
 Note: If instalation fails, change repositories and update aptitude.
 
 ### Config
-Go to `/etc/avahi/services/`  create a new file `name.service` with `name` whatever.
+Go to `/etc/avahi/services/`  create a new file `name.service` with `name` whatever. Fill it with:
+
+      <?xml version="1.0" standalone='no'?><!--*-nxml-*-->
+      <!DOCTYPE service-group SYSTEM "avahi-service.dtd">
+      <service-group>
+            <name replace-wildcards="yes">%h</name>
+            <service>
+                <type>_serviceType._tcp</type>
+                <port>5598</port>
+            </service>
+      </service-group>
 
 DOC:
 http://manpages.ubuntu.com/manpages/lucid/man8/avahi-daemon.8.html
