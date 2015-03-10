@@ -42,6 +42,11 @@ Go to `/etc/avahi/services/`  create a new file `name.service` with `name` whate
             </service>
       </service-group>
 
+
+Relaunch avahi's daemon `sudo avahi-daemon --reload` and the service will be running now. 
+
+Test it using avahi-discover. You will see a list of service types with hosts that has this types in local network
+
 DOC:
 http://manpages.ubuntu.com/manpages/lucid/man8/avahi-daemon.8.html
 http://manpages.ubuntu.com/manpages/lucid/man5/avahi.service.5.html
