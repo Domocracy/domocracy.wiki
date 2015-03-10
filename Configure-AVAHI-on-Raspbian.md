@@ -28,3 +28,8 @@
 
 
 Note: If instalation fails, change repositories and update aptitude.
+
+
+http://manpages.ubuntu.com/manpages/lucid/man8/avahi-daemon.8.html
+http://manpages.ubuntu.com/manpages/lucid/man5/avahi.service.5.html
+http://manpages.ubuntu.com/manpages/lucid/man5/avahi-daemon.conf.5.html
