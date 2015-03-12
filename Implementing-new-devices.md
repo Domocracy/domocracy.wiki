@@ -19,3 +19,5 @@ This method should always invoke super class' serialize and contribute to the re
 For each type of panel the new device provides, one must derive the DevicePanel class. DevicePanel extends View, and thus must be constructed with a valid context (that shall be passed to the child class during construction). One may override stateChanged method if the panel needs to be notified of changes in the device.
 
 ## Hub side
+
+Technically, the only requisite to create a new type of device in the Hub is to derive Device class (and so overriding, if necessary, read and serialize methods). In most practical cases, however, one will most likely want to inherit from Actuator instead, and override the runCommand too.
