@@ -17,6 +17,11 @@ This method should always invoke super class' serialize and contribute to the re
 
 ### DevicePanel
 For each type of panel the new device provides, one must derive the DevicePanel class. DevicePanel extends View, and thus must be constructed with a valid context (that shall be passed to the child class during construction). One may override stateChanged method if the panel needs to be notified of changes in the device.
+`void stateChanged(JSONObject _state)`
+_state can be either a partial or complete definition of device's state.
+If the panel has information of its own, you should also override the queryCommand method.
+`JSONObject queryCommand()`
+This method returns a command in JSONObject format. This is the command you should issue to the device in order to exert the functionality of this pannel.
 
 ## Hub side
 
