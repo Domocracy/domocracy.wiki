@@ -10,5 +10,5 @@ This is the official resource for Documentation on Domocracy. Although at this t
 * [Configure AVAHI on Raspbian](https://github.com/joscormir/domocracy/wiki/Configure-AVAHI-on-Raspbian)
 
 Architecture
-* https://github.com/joscormir/domocracy/wiki/Device-support-architecture-(Not-yet-implemented)
-* https://github.com/joscormir/domocracy/wiki/Implementing-new-devices
+* [Device support architecture](https://github.com/joscormir/domocracy/wiki/Device-support-architecture)
+* [Implementing new devices](https://github.com/joscormir/domocracy/wiki/Implementing-new-devices)
