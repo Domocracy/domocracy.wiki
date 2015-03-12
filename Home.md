@@ -11,3 +11,4 @@ This is the official resource for Documentation on Domocracy. Although at this t
 
 Architecture
 * https://github.com/joscormir/domocracy/wiki/Device-support-architecture-(Not-yet-implemented)
+* https://github.com/joscormir/domocracy/wiki/Implementing-new-devices
