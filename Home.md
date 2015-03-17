@@ -12,3 +12,4 @@ This is the official resource for Documentation on Domocracy. Although at this t
 Architecture
 * [Device support architecture](https://github.com/joscormir/domocracy/wiki/Device-support-architecture)
 * [Implementing new devices](https://github.com/joscormir/domocracy/wiki/Implementing-new-devices)
+* [Device panel standard](https://github.com/joscormir/domocracy/wiki/Device-Panel-standardization)
