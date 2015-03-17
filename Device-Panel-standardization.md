@@ -1,4 +1,4 @@
-![](https://www.dropbox.com/s/g0yus1zu88tg4i8/devicePanelLayout.png?dl=0)
+![](http://imageshack.com/a/img540/7558/21X2ua.png)
 
 XML code standard:
 
