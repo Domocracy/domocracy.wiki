@@ -31,10 +31,15 @@ Example:  `localhost/public/InfoHub/` or `localhost/user/Timmy/room/LivingRoom`
 
 **User**: Access to user's entities (Rooms, devices, etc.)
 * room/`Room_Id`: Url to put and get information about rooms.
+      * `GET`: 
+      * `PUT`: 
 * device/`device_Id`: Url to put and get information and states to an especific device.
+      * `GET`: 
+      * `PUT`: 
 * devicesList: Url to get device Ids from the hub.
       * `GET`: server response with a json with an array list of devices id.
 * searchDevices: Url to make hub search new devices.
+      * `GET`: 
 
 **Public**
 * InfoHub: Url to get hub's infomation.
