@@ -24,8 +24,9 @@ Example:  `localhost/public/InfoHub/` or `localhost/user/Timmy/room/LivingRoom`
 * Config urls:
       * `User_Name`:
             * ...
+
 * Admin urls:
-      * `User_Name:
+      * `User_Name`:
             * ...
 * User: Access to user's entities (Rooms, devices, etc.)
       * room:
