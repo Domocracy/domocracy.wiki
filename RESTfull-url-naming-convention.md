@@ -11,7 +11,7 @@ The following diagram shows how to compose URLs
      |                     |--->`Room_Id`
      |            |--->device/
      |                     |--->`Device_Id`
-     |            |--->deviceList
+     |            |--->devicesList
      |--->Public/
      |      |--->InfoHub
      |      |--->RegisterUser
@@ -22,13 +22,14 @@ Example:  `localhost/public/InfoHub/` or `localhost/user/Timmy/room/LivingRoom`
 
 **Config urls**:
 * `User_Name`:
-      * sdasd
+      * ...
 
 **Admin urls**:
 * `User_Name`:
-      * asdasd
+      * ...
 
 **User**: Access to user's entities (Rooms, devices, etc.)
-* room:
-       * `Room_Id`:
+* room/`Room_Id`: Url to put and get information about rooms.
+* device/`device_Id`: Url to put and get information and states to an especific device.
+* devicesList: Url to get device Id list.
 
