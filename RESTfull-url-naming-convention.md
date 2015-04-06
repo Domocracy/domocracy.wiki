@@ -11,6 +11,7 @@ The following diagram shows how to compose URLs
      |                     |--->Room_Id
      |            |--->device/
      |                     |--->Device_Id
+     |            |--->deviceList
      |--->Public/
      |      |--->InfoHub
      |      |--->RegisterUser
