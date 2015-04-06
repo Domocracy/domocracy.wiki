@@ -33,3 +33,6 @@ Example:  `localhost/public/InfoHub/` or `localhost/user/Timmy/room/LivingRoom`
 * device/`device_Id`: Url to put and get information and states to an especific device.
 * devicesList: Url to get device Id list.
 
+**Public**
+* InfoHub: Url to get hub's infomation.
+* RegisterUser: Url to register new users into the hub.
