@@ -19,3 +19,8 @@ The following diagram shows how to compose URLs
 
 
 Example:  `localhost/public/InfoHub/` or `localhost/user/Timmy/room/LivingRoom`
+
+
+* Config urls:
+      * `User_Name`:
+            * ...
