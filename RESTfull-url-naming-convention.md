@@ -2,15 +2,15 @@ The following diagram shows how to compose URLs
 
     IP/
      |--->Config/
-     |      |--->User_Name
+     |      |--->`User_Id`
      |--->Admin/
-     |      |--->User_Name
+     |      |--->`User_Id`
      |--->user/
-     |      |--->User_Id/
+     |      |--->`User_Id`/
      |            |--->room/
-     |                     |--->Room_Id
+     |                     |--->`Room_Id`
      |            |--->device/
-     |                     |--->Device_Id
+     |                     |--->`Device_Id`
      |            |--->deviceList
      |--->Public/
      |      |--->InfoHub
@@ -24,3 +24,11 @@ Example:  `localhost/public/InfoHub/` or `localhost/user/Timmy/room/LivingRoom`
 * Config urls:
       * `User_Name`:
             * ...
+* Admin urls:
+      * `User_Name:
+            * ...
+* User: Access to user's entities (Rooms, devices, etc.)
+      * room:
+            * `Room_Id`:
+                  * asdasd
+
