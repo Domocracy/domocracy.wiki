@@ -20,15 +20,13 @@ The following diagram shows how to compose URLs
 
 Example:  `localhost/public/InfoHub/` or `localhost/user/Timmy/room/LivingRoom`
 
-
-* Config urls:
-      * `User_Name`:
-            * asdasd
-* Admin urls:
-      * `User_Name`:
-            * asdasd
-* User: Access to user's entities (Rooms, devices, etc.)
-      * room:
-            * `Room_Id`:
-                  * asdasd
+** Config urls**:
+* `User_Name`:
+      * sdasd
+**Admin urls**:
+* `User_Name`:
+      * asdasd
+**User**: Access to user's entities (Rooms, devices, etc.)
+* room:
+       * `Room_Id`:
 
